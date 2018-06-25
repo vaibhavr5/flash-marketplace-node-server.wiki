@@ -15,7 +15,7 @@ Seller can view all the ads posted by him on going to the "My Ads" tab. Also can
 ## Buyer and Craigslist Products and our marketplace products
 Buyer on searching for a product in our marketplace can get results which include both the products posted on our marketplace as well as the products which are posted on craigslist (fetched using the craigslist API).
 
-## ADMIN - Login as admin -> username: admin, password: admin
+## USE CASES FOR ADMIN - Login as admin -> username: admin, password: admin
 1. Can view the list of all registered users.
 2. Can view the list of ads posted by each user.
 3. In addition the admin can delete an user which will also delete all the ads posted by the user.
